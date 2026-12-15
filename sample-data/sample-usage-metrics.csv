@@ -1,0 +1,6 @@
+resource_id,date,cpu,memory
+aws-ec2-prod-01,2026-12-01,12.5,22.0
+aws-ec2-prod-01,2026-12-02,14.0,24.5
+aws-ec2-prod-01,2026-12-03,11.2,21.8
+aws-ec2-prod-01,2026-12-04,15.8,25.1
+aws-ec2-prod-01,2026-12-05,13.4,23.0

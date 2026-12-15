@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  --cw-violet: #8166F5;
+  --cw-violet-surface: #7454DF;
+  --cw-lime: #D4F34A;
+  --font-sans: 'IBM Plex Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dark Mode */
+html.dark body {
+  background-color: #0E0F12;
+  color: #F4F4F5;
+}
+html.dark .bg-\[\#0B111C\] {
+  background-color: #0E0F12 !important;
+}
+html.dark .bg-\[\#101826\],
+html.dark .bg-\[\#101826\]\/60 {
+  background-color: #16171C !important;
+}
+html.dark .bg-\[\#151F2E\] {
+  background-color: #16171C !important;
+}
+html.dark .border-\[\#1F2D42\],
+html.dark .border-\[\#263345\] {
+  border-color: #262830 !important;
+}
+html.dark .text-\[\#E8EDF5\] {
+  color: #F4F4F5 !important;
+}
+html.dark .text-\[\#94A3B8\] {
+  color: #9CA3AF !important;
+}
+html.dark .text-\[\#56C7DF\] {
+  color: #D4F34A !important;
+}
+html.dark .bg-\[\#56C7DF\] {
+  background-color: var(--cw-violet-surface) !important;
+  border-color: var(--cw-violet-surface) !important;
+  color: #FFFFFF !important;
+}
+html.dark .text-\[\#34D399\] {
+  color: #D4F34A !important;
+}
+
+/* Light Mode */
+html.light body {
+  background-color: #F2F3F5;
+  color: #141518;
+}
+html.light .bg-\[\#0B111C\] {
+  background-color: #F2F3F5 !important;
+}
+html.light .bg-\[\#0B111C\]\/60,
+html.light .bg-\[\#0B111C\]\/50 {
+  background-color: rgba(242, 243, 245, 0.9) !important;
+}
+html.light .bg-\[\#101826\],
+html.light .bg-\[\#101826\]\/60 {
+  background-color: #FFFFFF !important;
+}
+html.light .bg-\[\#151F2E\] {
+  background-color: #FFFFFF !important;
+}
+html.light .border-\[\#1F2D42\],
+html.light .border-\[\#263345\] {
+  border-color: #E4E5E9 !important;
+}
+html.light .text-\[\#E8EDF5\] {
+  color: #141518 !important;
+}
+html.light .text-\[\#94A3B8\] {
+  color: #52525B !important;
+}
+html.light .text-\[\#56C7DF\] {
+  color: #6D28D9 !important;
+}
+html.light .bg-\[\#56C7DF\] {
+  background-color: #D4F34A !important;
+  border-color: #D4F34A !important;
+  color: #141518 !important;
+}
+html.light .text-\[\#34D399\] {
+  color: #4D7C0F !important;
+}
+
+html.light .text-amber-200,
+html.light .text-amber-300,
+html.light .text-amber-400 {
+  color: #92400E !important;
+}
+html.light .bg-amber-500\/10 {
+  background-color: #FEF3C7 !important;
+}
+html.light .border-amber-500\/30 {
+  border-color: #F59E0B !important;
+}
+html.light .text-rose-300,
+html.light .text-rose-400 {
+  color: #BE123C !important;
+}
+html.light .text-\[\#64748B\] {
+  color: #475569 !important;
+}
+
+/* Recharts sets tick and legend colors inline. Keep small labels legible on white. */
+html.light .recharts-cartesian-axis-tick-value { fill: #475569 !important; }
+html.light .recharts-legend-item-text { color: #334155 !important; }
+html.light :is(.recharts-bar-rectangle, .recharts-legend-item, .recharts-line-dots) [fill="#56C7DF"] { fill: #08768c; }
+html.light :is(.recharts-bar-rectangle, .recharts-legend-item, .recharts-line-dots) [fill="#34D399"] { fill: #047857; }
+html.light .recharts-wrapper [stroke="#56C7DF"] { stroke: #08768c; }
+html.light .recharts-wrapper [stroke="#9B8AFB"] { stroke: #6d28d9; }

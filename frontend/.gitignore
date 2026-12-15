@@ -1,0 +1,4 @@
+# The repository ignore file covers shared build and development artifacts.
+*.local
+*.njsproj
+*.sln
