@@ -154,6 +154,8 @@ npm run dev
 
 ## Production build and preview
 
+For public hosting, follow the [Vercel, Render and MongoDB Atlas deployment guide](DEPLOYMENT.md). The commands below cover local preview.
+
 For a local production-mode check, set `NODE_ENV=production` and `CORS_ORIGIN=http://127.0.0.1:4173` in the backend environment. Restart the backend with the production command.
 
 ```sh

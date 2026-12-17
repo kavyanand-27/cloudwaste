@@ -17,6 +17,9 @@ const app = express();
 
 const allowedOrigins = readOrigins(process.env);
 
+// On Render only, use the nearest forwarded address for per-client auth limits.
+if (process.env.RENDER === 'true') app.set('trust proxy', 1);
+
 app.disable('x-powered-by');
 app.use((_req, res, next) => {
   res.set({
